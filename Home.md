@@ -14,7 +14,7 @@
 
 ***
 
-## This section describes the most common types of damage Smart Image is able to fix:
+## The most common types of damage Smart Image is able to fix:
 
 
 **Problem:** The image is too noisy.
