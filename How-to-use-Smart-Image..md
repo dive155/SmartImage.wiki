@@ -1,6 +1,21 @@
-**This section describes the most common types of damage Smart Image is able to fix:**
+## How to use Smart Image:
+1. Start by launching **Smart Image.exe**.
+* Press **File**, then click **Open**.
+* Select an image you wish to edit and press **Open**.
+* Choose a filter from the Tool Box on the right side of the window.
+* Change the filter's settings according to your needs (you can experiment).
+* Execute the filter by pressing the according button.
+* Wait for the processing to finish.
+* Take a look at the result. You can switch between **Source View** and **Result View** by pressing according buttons.
+* If you're not satisfied with the result, you can choose a different filter or settings. No changes are saved until **Apply Changes** button is pressed.
+* If you're satisfied with the result, press **Apply Changes**.
+* You can repeat steps 4-10 as many times as you wish.
+* If you want to save the edited image, then press **File** and click **Save**
 
 ***
+
+## This section describes the most common types of damage Smart Image is able to fix:
+
 
 **Problem:** The image is too noisy.
 
