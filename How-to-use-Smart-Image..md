@@ -2,7 +2,7 @@
 1. Start by launching **Smart Image.exe**.
 * Press **File**, then click **Open**.
 * Select an image you wish to edit and press **Open**.
-* Choose a filter from the Tool Box on the right side of the window.
+* Choose a filter from one of the tabs on the right side of the window.
 * Change the filter's settings according to your needs (you can experiment).
 * Execute the filter by pressing the according button.
 * Wait for the processing to finish.
