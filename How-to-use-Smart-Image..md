@@ -11,7 +11,6 @@
 ![](https://github.com/dive155/SmartImage/blob/master/readme/noise.png) 
 ![](https://github.com/dive155/SmartImage/blob/master/readme/noise_fixed.png)
 
-
 ***
 
 **Problem:** The image is covered with black and white dots.
@@ -44,3 +43,47 @@
 
 ![](https://github.com/dive155/SmartImage/blob/master/readme/contrast.png)
 ![](https://github.com/dive155/SmartImage/blob/master/readme/contrast_fixed.png)
+
+***
+
+**Problem:** Colors are too pale.
+
+**Solution:** Try fiddling around with settings in the **"Color correction"** section, especially with Saturation slider.
+
+**The image after adjusting Saturation:**
+
+![](https://github.com/dive155/SmartImage/blob/master/readme/contrast_fixed.png)
+![](https://github.com/dive155/SmartImage/blob/master/readme/satur_fixed.png)
+
+***
+
+**Problem:** The brightness is messed up.
+
+**Solution:** Maybe **Power function transformation** from the "Curves" section can help.
+
+**The image after Power function transformation:** 
+
+![](https://github.com/dive155/SmartImage/blob/master/readme/brightness.png)
+![](https://github.com/dive155/SmartImage/blob/master/readme/brightness_fixed.png)
+
+***
+
+**Problem:** The image is blurry.
+
+**Solution:** To a certain extent this issue can be solved by applying filters from the **"Edge sharpening"** section
+
+**The image after Sharpness increase via local contrast:** 
+
+![](https://github.com/dive155/SmartImage/blob/master/readme/blur.png)
+![](https://github.com/dive155/SmartImage/blob/master/readme/blur_fixed.png)
+
+***
+
+**Problem:** I want to detect all the edges on the image.
+
+**Solution:** There is an entire section dedicated for this task and it's called **"Edge detection"**
+
+**The image after applying Sobel filter:**
+
+![](https://github.com/dive155/SmartImage/blob/master/readme/normal.png)
+![](https://github.com/dive155/SmartImage/blob/master/readme/edges.png)
