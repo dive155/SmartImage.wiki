@@ -12,6 +12,9 @@
 * You can repeat steps 4-10 as many times as you wish.
 * If you want to save the edited image, then press **File** and click **Save**
 
+
+**[Full list of filters.](https://github.com/dive155/SmartImage/wiki/Full-list-of-filters)**
+
 ***
 
 ## The most common types of damage Smart Image is able to fix:
