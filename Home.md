@@ -1,3 +1,5 @@
+## [Download the latest version](https://github.com/dive155/SmartImage/releases)
+
 ## How to use Smart Image:
 1. Start by launching **Smart Image.exe**.
 * Press **File**, then click **Open**.
